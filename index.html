@@ -1,0 +1,379 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Ahmed Abdulrahman | Global Journey & Fitness Ethos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <nav class="main-nav">
+        <div class="nav-logo">
+            <i class="fas fa-dumbbell"></i> Ahmed A.
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" class="active" data-page="home">Home</a></li>
+            <li><a href="#" data-page="about">About Us</a></li>
+            <li><a href="#" data-page="gallery">Gallery</a></li>
+            <li><a href="#" data-page="projects">Projects</a></li>
+            <li><a href="#" data-page="contact">Contact Us</a></li>
+        </ul>
+        <div class="nav-toggle" id="navToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <div class="main-card" id="mainCard">
+        <!-- ========== HOME PAGE ========== -->
+        <div id="homePage" class="page-content active-page">
+            <div class="hero-header">
+                <img src="ahmed.jpg" alt="Ahmed Abdulrahman" class="profile-photo" id="profileImg" onerror="handleImageError()">
+                <div class="fallback-avatar" id="fallbackAvatar">📷</div>
+                <h1>Ahmed Abdulrahman</h1>
+                <div class="badge-location">
+                    <i class="fas fa-map-pin"></i> KSA → Ethiopia | <i class="fas fa-dumbbell"></i> Fitness | Grade 11
+                </div>
+            </div>
+            <div class="content-expanded">
+                <div class="two-columns">
+                    <div class="info-card">
+                        <div class="card-title">
+                            <i class="fas fa-route"></i> My Journey
+                        </div>
+                        <ul class="info-list">
+                            <li><strong>🇸🇦 Born in KSA:</strong> <span>Spent my first 10 years there, started school, made friends, fell in love with football.</span></li>
+                            <li><strong>✈️ Move to Ethiopia:</strong> <span>Continued from 5th grade onward. New country, new energy.</span></li>
+                            <li><strong>📍 Grades 7–8:</strong> <span><i class="fas fa-school"></i> Burka Bori — those years taught me how to adapt. I remember running on dusty fields after class, not knowing that would turn into my fitness spark.</span></li>
+                            <li><strong>📍 Grades 9–11:</strong> <span><i class="fas fa-graduation-cap"></i> Bori — currently in Grade 11. This place feels like home now. I balance books and burpees every single day.</span></li>
+                            <li><strong>👨‍👩‍👧‍👦 Family:</strong> <span>My parents and two siblings — five of us total. They keep me grounded.</span></li>
+                            <li><strong>🎂 Age:</strong> <span>18 — still young but hungry to prove myself.</span></li>
+                        </ul>
+                        <div class="journey-highlight">
+                            <i class="fas fa-chalkboard-user"></i> <strong>School timeline:</strong> 10 years in Saudi → 5th grade in Ethiopia → Grade 7-8 (Burka Bori) → Grade 9-11 (Bori). Right now I'm in Grade 11 at Bori, pushing hard.
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-title">
+                            <i class="fas fa-heartbeat"></i> Fitness & Contact
+                      </div>
+                        <p style="margin-bottom: 12px;">🏆 <strong>Working out saved me.</strong> When I felt lost moving between schools, the gym was the one thing that never changed.</p>
+                        <div class="fitness-grid">
+                            <span class="fitness-badge"><i class="fas fa-running"></i> 5x/week strength</span>
+                            <span class="fitness-badge"><i class="fas fa-swimmer"></i> Calisthenics</span>
+                            <span class="fitness-badge"><i class="fas fa-apple-alt"></i> Clean eating</span>
+                            <span class="fitness-badge"><i class="fas fa-brain"></i> Mindset first</span>
+                        </div>
+                        <div class="quote-area">
+                            <i class="fas fa-quote-left"></i> “Burka Bori or Bori — doesn't matter where. I bring my mat, my music, and my why.”
+                        </div>
+                        <div style="margin-top: 1.2rem;">
+                            <div class="contact-block">
+                                <i class="fas fa-phone-alt"></i>
+                                <div><strong>Phone:</strong> <a href="tel:+251912234567">0912234567</a> (Ethiopia)</div>
+                            </div>
+                            <div class="contact-block">
+                                <i class="fas fa-envelope"></i>
+                                <div><strong>Email:</strong> <a href="mailto:ahmedabdurahman14@gmail.com">ahmedabdurahman14@gmail.com</a></div>
+                            </div>
+                            <div class="contact-block">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div><strong>Current city:</strong> Bori, Ethiopia</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-title">
+                            <i class="fas fa-landmark"></i> Burka Bori → Bori (My Story)
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year"><i class="far fa-calendar-alt"></i> Grades 7–8 | Burka Bori</div>
+                            <p>Burka Bori wasn't easy at first. New teachers, new friends, new everything. But I found my rhythm. I started doing push-ups in the morning before class. By the end of 8th grade, I could do 50 without stopping. That's where the obsession began.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year"><i class="far fa-calendar-alt"></i> Grades 9–11 | Bori (Now)</div>
+                            <p>Bori is where I'm leveling up. Grade 11 keeps me busy — physics, chemistry, all of it — but I never skip my afternoon session. A few of my classmates join me sometimes. We call ourselves the "Bori Fit Crew" unofficially. Nothing fancy, just consistency.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year"><i class="fas fa-globe"></i> Two Worlds</div>
+                            <p>Growing up between Saudi and Ethiopia changed how I see things. I speak Arabic and English. I'm picking up more Amharic and Oromo phrases every week. Each place gave me something: Saudi gave me structure, Ethiopia gave me heart.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="card-title">
+                            <i class="fas fa-bullseye"></i> Goals & Daily Life
+                        </div>
+                        <ul class="info-list">
+                      <li><strong>🏅 Fitness goal:</strong> <span>Muscle-ups by end of this year. Right now I'm stuck at 10 pull-ups. Getting there.</span></li>
+                            <li><strong>📚 School goal:</strong> <span>Top 3 in Grade 11 science stream. No excuses.</span></li>
+                            <li><strong>🧘 Daily routine:</strong> <span>Wake up 5:30 AM, stretch, school 8 AM - 3 PM, workout at 4 PM, study at night. Repeat.</span></li>
+                            <li><strong>🌟 Who I look up to:</strong> <span>David Goggins, Eliud Kipchoge, and the local Ethiopian runners I see training at dawn.</span></li>
+                            <li><strong>💡 Random thing:</strong> <span>My first 5K run was in Burka Bori for a school charity thing. Finished in 26 minutes and threw up after. Best feeling ever.</span></li>
+                            <li><strong>🍽 What I eat:</strong> <span>Injera, eggs, chicken, lots of vegetables, and water all day. No soda since 2023.</span></li>
+                        </ul>
+                        <div class="quote-area" style="background:#eef2ea; margin-top: 1rem;">
+                            <i class="fas fa-hand-fist"></i> “From the dusty tracks of Burka Bori to the classrooms in Bori — I'm just getting started.”
+                        </div>
+                    </div>
+
+                    <div class="dynamic-zone" id="dynamicFactZone">
+                        <div class="fact-text">
+                            <i class="fas fa-dice-d6" style="margin-right: 10px; color:#e67e22;"></i>
+                            <span id="randomFactMessage">💪 Burka Bori's hills made my legs stronger than any gym ever could.</span>
+                        </div>
+                        <button class="fact-btn" id="randomizeFactBtn"><i class="fas fa-sync-alt"></i> Another story</button>
+                    </div>
+
+                    <div style="grid-column: span 2; background: #e9f1ec; border-radius: 1.5rem; padding: 1.2rem 1.5rem; margin-top: 0.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem;">
+                        <div><i class="fas fa-quote-right" style="font-size: 1.8rem; opacity: 0.5;"></i> <strong>What I tell myself:</strong> "Don't complain about the weights. Lift them."</div>
+                        <div><i class="fas fa-calendar-week"></i> Training right now: Push / Pull / Legs + running on rest days</div>
+                    </div>
+                </div>
+                <footer class="site-footer">
+                    <i class="fas fa-dumbbell"></i> Ahmed Abdulrahman — Born in KSA, grew up in Ethiopia, sharpened in Burka Bori & Bori. Grade 11 | 18 years
+                </footer>
+            </div>
+        </div>
+
+        <!-- ========== ABOUT US PAGE ========== -->
+        <div id="aboutPage" class="page-content">
+            <div class="hero-header mini-header">
+                <h1><i class="fas fa-users"></i> About Us</h1>
+                <div class="badge-location">Our story & values</div>
+            </div>
+            <div class="content-expanded">
+                <div class="info-card full-width-card">
+                    <div class="card-title"><i class="fas fa-globe-africa"></i> Who We Are</div>
+                    <p>We are a community driven by resilience, movement, and the belief that your environment doesn't define your limits — your mindset does. Ahmed's journey from Saudi Arabia to Ethiopia, through Burka Bori and now Bori, reflects the spirit of embracing change while staying disciplined. This platform shares authentic experiences, fitness insights, and the power of cross-cultural growth.</p>
+                    <br>
+                    <p>Our mission: Inspire young people, especially students, to blend academics with physical strength. We believe that a strong body fuels a sharp mind. No fancy gyms required — just consistency and heart.</p>
+                 </div>
+                <div class="two-columns" style="margin-top: 1rem;">
+                    <div class="info-card"><i class="fas fa-heart" style="color:#e67e22; font-size: 2rem;"></i> <h3>Core Values</h3><p>Discipline, respect for every journey, and showing up even when it's hard. We celebrate small wins — from that first pull-up to surviving a tough exam week.</p></div>
+                    <div class="info-card"><i class="fas fa-road"></i> <h3>The Burka Bori Effect</h3><p>The dusty fields, the early morning runs, the simplicity — that's where champions are made. Our philosophy is rooted in that raw, unfiltered effort.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== GALLERY PAGE ========== -->
+        <div id="galleryPage" class="page-content">
+            <div class="hero-header mini-header">
+                <h1><i class="fas fa-images"></i> Gallery</h1>
+                <div class="badge-location">Where I train & play</div>
+            </div>
+            <div class="content-expanded">
+                <div class="gallery-grid">
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="football.jpg" class="gallery-img" id="footballImg">
+                        </div>
+                        <div class="gallery-caption">
+                            <i class="fas fa-futbol"></i> Football Field – Bori, Ethiopia. After school matches and fitness drills.
+                        </div>
+                    </div>
+                    <div class="gallery-card">
+                        <div class="gallery-img-wrapper">
+                            <img src="basket.jpg" class="gallery-img" id="basketballImg">
+                        </div>
+                        <div class="gallery-caption">
+                            <i class="fas fa-basketball-ball"></i> Basketball Court – Burka Bori campus. Where I built my explosive jumps.
+                        </div>
+                    </div>
+                </div>
+                <div class="journey-highlight" style="margin-top: 1.5rem; text-align: center;">
+                    <i class="fas fa-camera"></i> "Every field and court taught me teamwork and endurance. These are my training grounds."
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== PROJECTS PAGE ========== -->
+        <div id="projectsPage" class="page-content">
+            <div class="hero-header mini-header">
+                <h1><i class="fas fa-code-branch"></i> Projects</h1>
+                <div class="badge-location">What I'm building</div>
+            </div>
+            <div class="content-expanded">
+                <div class="info-card">
+                    <div class="card-title"><i class="fas fa-dumbbell"></i> Bori Fit Crew Initiative</div>
+                    <p>An after-school program for students in Bori who want to get stronger without equipment. We meet every Tuesday and Thursday. So far, 12 members have joined, and we've organized two free fitness workshops.</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-title"><i class="fas fa-chalkboard"></i> Grade 11 Science Guide</div>
+                    <p>Collaborating with classmates to create a free study booklet for physics and biology. Aiming to distribute it to students in Burka Bori area by end of semester.</p>
+                </div>
+                <div class="info-card">
+                    <div class="card-title"><i class="fas fa-running"></i> 5K Charity Run (Planning)</div>
+                    <p>Goal: organize a small charity run in Bori to raise funds for local sports equipment. Target date: next school break.</p>
+                </div>
+            </div>
+        </div>
+            <!-- ========== CONTACT US PAGE ========== -->
+        <div id="contactPage" class="page-content">
+            <div class="hero-header mini-header">
+                <h1><i class="fas fa-address-card"></i> Contact Us</h1>
+                <div class="badge-location">Let's connect & grow together</div>
+            </div>
+            <div class="content-expanded">
+                <div class="two-columns">
+                    <div class="info-card">
+                        <div class="card-title"><i class="fas fa-phone-alt"></i> Reach Out</div>
+                        <div class="contact-block"><i class="fas fa-mobile-alt"></i> Call / WhatsApp: <strong>+251 912 234 567</strong></div>
+                        <div class="contact-block"><i class="fas fa-envelope-open-text"></i> Email: <a href="mailto:ahmedabdurahman14@gmail.com">ahmedabdurahman14@gmail.com</a></div>
+                        <div class="contact-block"><i class="fab fa-telegram"></i> Telegram: @Ahmed_FitEthio</div>
+                        <div class="contact-block"><i class="fab fa-instagram"></i> Instagram: @ahmed.bori.fitness</div>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-title"><i class="fas fa-paper-plane"></i> Send a Message</div>
+                        <form id="contactForm" style="display: flex; flex-direction: column; gap: 1rem;">
+                            <input type="text" placeholder="Your name" style="padding: 10px; border-radius: 30px; border:1px solid #cde2d8; font-family: inherit;">
+                            <input type="email" placeholder="Your email" style="padding: 10px; border-radius: 30px; border:1px solid #cde2d8;">
+                            <textarea rows="3" placeholder="Your message..." style="padding: 10px; border-radius: 20px; border:1px solid #cde2d8; font-family: inherit;"></textarea>
+                            <button type="button" class="fact-btn" id="fakeSendBtn" style="width: fit-content;">Send <i class="fas fa-paper-plane"></i></button>
+                            <div id="formFeedback" style="font-size:0.8rem; color:#2c7a5e;"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const pageElements = {
+        home: document.getElementById('homePage'),
+        about: document.getElementById('aboutPage'),
+        gallery: document.getElementById('galleryPage'),
+        projects: document.getElementById('projectsPage'),
+        contact: document.getElementById('contactPage')
+    };
+    const navLinks = document.querySelectorAll('.nav-links li a');
+    
+    function showPage(pageId) {
+        Object.keys(pageElements).forEach(key => {
+            if (pageElements[key]) {
+                pageElements[key].classList.remove('active-page');
+            }
+        });
+        if (pageElements[pageId]) {
+            pageElements[pageId].classList.add('active-page');
+        }
+        navLinks.forEach(link => {
+            const linkPage = link.getAttribute('data-page');
+            if (linkPage === pageId) {
+                link.classList.add('active');
+            } else {
+                link.classList.remove('active');
+            }
+        });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    
+    navLinks.forEach(link => {
+        link.addEventListener('click', (e) => {
+            e.preventDefault();
+            const page = link.getAttribute('data-page');
+            if (page && pageElements[page]) showPage(page);
+        });
+    });
+    
+    showPage('home');
+    
+    const stories = [
+        "🏃‍♂️ Back in Burka Bori (grade 7), I used to run laps around the school field before anyone else woke up. Teachers thought I was crazy.",
+        "📚 In Bori now, I started a small after-school workout group. Just four of us, but we push each other hard.",
+        "💪 When I first moved to Bori for grade 9, I could only do 3 pull-ups. Now I'm at 12. Small wins.",
+        "🌍 Moving from Saudi to Ethiopia wasn't easy. But Burka Bori welcomed me, and Bori made me stronger.",
+        "🥇 My best 2km time is 7 minutes 20 seconds. Set that record near Bori school last semester.",
+        "🎯 Those two years in Burka Bori taught me something: discipline beats motivation every single time.",
+        "🏋️ I made up a workout called 'Burka Bori Special' — 100 squats, 50 push-ups, 20 pull-ups, then a 1-mile run. Try it.",
+        "🧠 Sometimes I study biology while holding a plank. Multitasking? Maybe. Effective? Definitely.",
+        "📞 If you're in Bori and want to train together, hit me up at 0912234567. I'm serious about this.",
+        "⭐️ I learned to cook eggs with berbere spice after workouts. Hits different.",
+        "🎒 Grade 11 is no joke. Chemistry, physics, plus training. But I'm handling it.",
+        "🔥 The morning runs in Burka Bori were brutal. Hot sun, dusty roads. But now nothing feels hard anymore.",
+        "🚀 One day I want to open a small gym in Bori for kids who can't afford fancy memberships.",
+        "🏅 Those hill sprints in Burka Bori broke me and rebuilt me — that's my own quote.",
+        "💧 I drink at least 3 liters of water a day. Ethiopian heat doesn't play around.",
+        "📧 Send me an email at ahmedabdurahman14@gmail.com if you want to talk fitness or just say hi."
+    ];
+    
+    const factSpan = document.getElementById('randomFactMessage');
+    const factBtn = document.getElementById('randomizeFactBtn');
+    if (factSpan && factBtn) {
+        function updateStory() {
+            const randomIndex = Math.floor(Math.random() * stories.length);
+            factSpan.innerHTML = stories[randomIndex];
+            const zone = document.getElementById('dynamicFactZone');
+            if (zone) {
+                zone.style.backgroundColor = "#fff9e8";
+                setTimeout(() => { zone.style.backgroundColor = "#fcf8e8"; }, 180);
+            }
+        }
+        updateStory();
+        factBtn.addEventListener('click', updateStory);
+    }
+    
+    function handleImageError() {
+        const img = document.getElementById('profileImg');
+        const fallback = document.getElementById('fallbackAvatar');
+        if (img && fallback) {
+            img.style.display = 'none';
+            fallback.style.display = 'flex';
+            fallback.innerHTML = '📸';
+        }
+    }
+    window.handleImageError = handleImageError;
+    
+    const footballImg = document.getElementById('footballImg');
+    const basketballImg = document.getElementById('basketballImg');
+    if (footballImg) {
+        footballImg.onerror = () => { footballImg.src = "https://placehold.co/600x400/1e5a48/ffffff?text=Football+Field"; };
+    }
+    if (basketballImg) {
+        basketballImg.onerror = () => { basketballImg.src = "https://placehold.co/600x400/1e5a48/ffffff?text=Basketball+Court"; };
+    }
+    
+    const fakeBtn = document.getElementById('fakeSendBtn');
+    const feedbackDiv = document.getElementById('formFeedback');
+    if (fakeBtn) {
+        fakeBtn.addEventListener('click', () => {
+            feedbackDiv.innerHTML = "📬 Thanks! Ahmed will reply within 24h. Stay strong 💪";
+            setTimeout(() => { feedbackDiv.innerHTML = ""; }, 3000);
+        });
+    }
+    
+    const toggleBtn = document.getElementById('navToggle');
+    const navLinksContainer = document.querySelector('.nav-links');
+    if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+            navLinksContainer.classList.toggle('show');
+        });
+    }
+    
+    document.querySelectorAll('.contact-block').forEach(block => {
+        block.addEventListener('mouseenter', () => {
+            block.style.backgroundColor = "#e8f1ec";
+          block.style.transform = "translateX(6px)";
+            block.style.transition = "0.2s";
+        });
+        block.addEventListener('mouseleave', () => {
+            block.style.backgroundColor = "#f2f7f4";
+            block.style.transform = "translateX(0)";
+        });
+    });
+    
+    const badge = document.querySelector('.badge-location');
+    if (badge) {
+        const hour = new Date().getHours();
+        let greeting = hour < 12 ? "Early morning grind 💪" : (hour < 17 ? "Afternoon study & sweat ☀️" : "Evening chill & reflect 🌙");
+        badge.setAttribute('title', greeting);
+        badge.style.cursor = "help";
+    }
+</script>
+</body>
+</html>
